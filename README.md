@@ -12,7 +12,7 @@ This is Unordered list:
 * My telegram
   javascript
 
-  let str = 'this is js code';
+  
 
   
 [this is link](http://github.com)
