@@ -15,6 +15,6 @@ This is Unordered list:
   let str = 'this is js code';
 
   ```
-[this is link] (http://github.com)
-![this is img] (https://user-images.githubusercontent.com)
+[this is link](http://github.com)
+![this is img](https://user-images.githubusercontent.com)
   
