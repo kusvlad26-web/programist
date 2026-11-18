@@ -7,9 +7,9 @@
 *This text will be italic*
 
 This is Unordered list:
-* Item 1
-* Item 2
-* Item 2a
+* My facebook
+* My website
+* My telegram
   ```javascript
 
   let str = 'this is js code';
