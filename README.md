@@ -8,8 +8,8 @@
 
 This is Unordered list:
 * [My facebook](https://www.facebook.com/?locale=ru_RU)
-* My website
-* My telegram
+* [My website](https://www.maisonmargiela.com/wx/)
+* [My telegram](https://web.telegram.org/k/)
   javascript
 
   
