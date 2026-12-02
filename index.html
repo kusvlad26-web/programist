@@ -1,11 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello GitHub</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>my name is</h1>
+  <div class="container">
+    <h1>Hello Git!</h1>
+
+    <div class="logo">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="data:image/png;base64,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"/>
+      </svg>
+    </div>
+
+    <h3>Today I studied such console commands:</h3>
+    <div class="code-box">
+      <ul>
+        <li>cd</li>
+        <li>dir</li>
+        <li>mkdir</li>
+        <li>rmdir</li>
+        <li>color</li>
+        <li>cls</li>
+      </ul>
+    </div>
+
+    <h3>And such git console commands:</h3>
+    <div class="code-box">
+      <ul>
+        <li>git add</li>
+        <li>git commit</li>
+        <li>git push</li>
+      </ul>
+    </div>
+  </div>
 </body>
 </html>
