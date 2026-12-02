@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 25px 15px;
+  background-color: #1a3744;
+  color: #ffffff;
+  font-family: Consolas, "Lucida Console", "Courier New", monospace;
+  text-align: center;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 28px;
+}
+
+.logo svg {
+  width: 150px;
+  height: 150px;
+  fill: #111518;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin: 25px 0 12px;
+  font-size: 16px;
+}
+
+.code-box {
+  background-color: #000000;
+  width: 150px;
+  margin: 0 auto;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+.code-box ul {
+  margin: 0;
+  padding-left: 24px;
+  list-style-type: square;
+  font-size: 14px;
+  line-height: 1.45;
+}
